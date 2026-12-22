@@ -1,0 +1,24 @@
+{
+  "name": "myntra-smart-outfit-studio",
+  "version": "1.0.0",
+  "description": "Myntra Smart Outfit Builder & Size-Confidence Storefront - Team 5 Hackathon Build",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "test": "node backend/tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "myntra",
+    "outfit-builder",
+    "size-advisor",
+    "fashion-ecommerce",
+    "fullstack",
+    "team-5"
+  ],
+  "author": "Team 5 (abhayvisk23)",
+  "license": "MIT"
+}
