@@ -3,10 +3,9 @@
 # 🛍️ Myntra Smart Outfit Builder & Size-Confidence Storefront
 
 > *Style complete outfits. Know your exact fit before you buy.*  
-> **Heisenbug Hunters (Team 5)** · **Veer Bahadur Singh Purvanchal University**
+> **Heisenbug Hunters (Team )** · **Veer Bahadur Singh Purvanchal University**
 
 [Live Demo](https://visk23.netlify.app)
-
 
 
 
