@@ -5,7 +5,7 @@
 > *Style complete outfits. Know your exact fit before you buy.*  
 > **Heisenbug Hunters (Team 5)** · **Veer Bahadur Singh Purvanchal University**
 
-[Live Demo](https://www.google.com/search?q=https%3A%2F%2Fvisk23.netlify.app)
+[Live Demo](https://visk23.netlify.app)
 
 
 
@@ -101,7 +101,7 @@ npm test
 | **Code Quality & GitHub Commits** | **20 pts** | Modular backend/frontend architecture, zero dependency bloat, clean incremental commits on `main` |
 | **Innovation & Myntra Relevance** | **20 pts** | Per-SKU brand sizing bias calibration, Stylist Harmony Scorer, and closed-loop SKU Calibration Alerts |
 
-## 👥 Heisenbug Hunters (Team 5)
+## 👥 Heisenbug Hunters (Team )
 
 **Veer Bahadur Singh Purvanchal University** · *Find · Debug · Fix*
 
@@ -113,4 +113,4 @@ npm test
 | **Ankit Maurya** | Team Member |
 | **Avesh Kumar** | Team Member |
 
-Built by **Heisenbug Hunters (Team 5)** for the Myntra Hackathon · [Live Demo](https://www.google.com/search?q=https%3A%2F%2Fvisk23.netlify.app) · [GitHub Repo](https://github.com/abhayvisk23/myntra-hackathon-project)
+Built by **Heisenbug Hunters (Team 5)** for the Myntra Hackathon · [Live Demo](https://visk23.netlify.app) · [GitHub Repo](https://github.com/abhayvisk23/myntra-hackathon-project)
